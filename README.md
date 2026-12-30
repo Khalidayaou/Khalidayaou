@@ -25,6 +25,10 @@ I also build mobile and full-stack applications with Flutter and Node.js.
 
 ## 🚀 Featured Projects
 
+<table>
+<tr>
+<td width="50%" valign="top">
+
 ### [UV Docs Agent](https://github.com/Khalidayaou/uv-docs-agent)
 ![AI agent for uv documentation](https://img.shields.io/badge/AI_agent_for_uv_documentation-0550AE?style=flat-square)
 
@@ -35,6 +39,9 @@ An agent that answers questions about the uv documentation.
 - **LLM-as-a-judge** evaluation with Groq
 
 `Python` `Pydantic AI` `Groq` `Jupyter`
+
+</td>
+<td width="50%" valign="top">
 
 ### [Urban Mobility Data Pipeline](https://github.com/Khalidayaou/urban-mobility-data-pipeline)
 ![End-to-end NYC mobility pipeline](https://img.shields.io/badge/End--to--end_NYC_mobility_pipeline-0550AE?style=flat-square)
@@ -48,12 +55,35 @@ A data engineering pipeline for NYC CitiBike data, from ingestion to dashboard.
 
 `Python` `PostgreSQL` `dbt` `Spark` `Kafka` `Docker` `Streamlit`
 
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### [Bladna Services](https://github.com/karimamaayou/bladnaservicesApp)
 ![Mobile services marketplace](https://img.shields.io/badge/Clients_meet_service_providers-0550AE?style=flat-square)
 
 A mobile app connecting clients with service providers: search, profiles, request management and in-app communication.
 
 `Flutter` `Node.js` `MySQL`
+
+</td>
+<td width="50%" valign="top">
+
+### [The Page](https://github.com/IIDOUY/The-Page)
+![Digital bookstore app](https://img.shields.io/badge/E--commerce_app_for_book_lovers-0550AE?style=flat-square)
+
+An Android app where readers browse, buy and download digital books, from new releases to classics.
+
+- **Catalogue** covering many genres
+- **Secure** purchasing
+- **Instant** downloads
+
+`Android` `Kotlin` `Gradle`
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -85,7 +115,7 @@ Data & Infra   ▸  Spark · Kafka · dbt · Airflow · Kestra · PostgreSQL · 
 
 <div align="center">
 
-<img src="assets/orbit.svg" width="100%" alt="Projects in orbit: UV Docs Agent, Mobility Pipeline, Bladna Services" />
+<img src="assets/orbit.svg" width="100%" alt="Projects in orbit: UV Docs Agent, Mobility Pipeline, Bladna Services, The Page" />
 
 </div>
 
