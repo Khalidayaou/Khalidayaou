@@ -1,97 +1,71 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,6,12,24&height=190&section=header&text=KHALID%20AYAOU&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Data%20Engineering%20%26%20AI%20%7C%20Agadir%2C%20Morocco&descAlignY=60&descSize=17&animation=twinkling" width="100%" alt="Khalid Ayaou, Data Engineering and AI, Agadir, Morocco" />
+<a href="https://github.com/Khalidayaou"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,6,12,24&height=180&section=header&text=KHALID%20AYAOU&fontSize=42&fontColor=ffffff&fontAlignY=40&animation=twinkling" width="100%" alt="Khalid Ayaou" /></a>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3200&pause=1200&color=58A6FF&center=true&vCenter=true&width=620&lines=Master's+student+in+Data+Engineering+%26+AI;Building+end-to-end+data+pipelines;AI+Agents+%26+Machine+Learning;Full-Stack+%26+Mobile+Development" alt="What I do" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3200&pause=1200&color=36BCF7&center=true&vCenter=true&width=620&lines=Data+%26+AI+Developer;Building+End-to-End+Data+Pipelines;AI+Agents+%26+ML+Systems;Turning+Data+into+Useful+Products" alt="What I do" />
 
-<br/>
-
+<p>
 <a href="https://www.linkedin.com/in/khalid-ayaou-43980a287/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
 <a href="mailto:khalidayaou147@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://github.com/Khalidayaou"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+</p>
 
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Looking_for-M1_Internship_in_Data_%2F_AI-2EA043?style=for-the-badge" alt="Looking for an M1 internship in Data or AI" />
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%" alt="" />
 
 </div>
 
----
+## About
 
-## 👋 About Me
+I'm a **Data & AI developer** from Agadir, Morocco. I build AI agents, machine learning systems and end-to-end data pipelines.
 
-I'm a **Master's student in Data Engineering and Artificial Intelligence** at **ENSIASD**, with a Licence d'Excellence in Data Analytics & AI and a DUT in Computer Engineering.
+I enjoy moving between the problem and the implementation: understanding the data, designing the system, and **shipping something that makes the result useful**.
 
-I like taking a project all the way: understanding the data, designing the system, and shipping something people can use.
-
-- 🔭 Building **AI agents**, **machine learning** applications and **data pipelines**
-- 🌱 Exploring **LLM tooling**, evaluation and modern data platforms
-- 📱 Also building **full-stack and mobile apps** with Flutter and Node.js
-- 🎯 Looking for an **M1 internship** in Data Engineering, Data Science or AI
+I also build mobile and full-stack applications with Flutter and Node.js.
 
 ---
 
 ## 🚀 Featured Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### [UV Docs Agent](https://github.com/Khalidayaou/uv-docs-agent)
+![AI agent for uv documentation](https://img.shields.io/badge/AI_agent_for_uv_documentation-0550AE?style=flat-square)
 
-### 🚲 [Urban Mobility Data Pipeline](https://github.com/Khalidayaou/urban-mobility-data-pipeline)
-
-End-to-end pipeline analyzing **NYC CitiBike** data.
-
-- Orchestrated with **Kestra**, ingested with **dlt**
-- Stored in **PostgreSQL**
-- Transformed with **dbt**, distributed processing with **Spark**
-- Real-time streaming with **Kafka**
-- Interactive dashboards with **Streamlit** and **Plotly**
-
-`Python` `SQL` `Docker` `PostgreSQL` `dbt` `Spark` `Kafka`
-
-</td>
-<td width="50%" valign="top">
-
-### 🤖 [UV Docs Agent](https://github.com/Khalidayaou/uv-docs-agent)
-
-AI agent that answers questions about the **uv** documentation.
+An agent that answers questions about the uv documentation.
 
 - **Lexical search** with minsearch
-- **Tool-calling agent** built with Pydantic AI
+- **Tool calling** with Pydantic AI
 - **LLM-as-a-judge** evaluation with Groq
 
 `Python` `Pydantic AI` `Groq` `Jupyter`
 
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
+### [Urban Mobility Data Pipeline](https://github.com/Khalidayaou/urban-mobility-data-pipeline)
+![End-to-end NYC mobility pipeline](https://img.shields.io/badge/End--to--end_NYC_mobility_pipeline-0550AE?style=flat-square)
 
-### 🤝 Bladna Services
+A data engineering pipeline for NYC CitiBike data, from ingestion to dashboard.
 
-Mobile app connecting **clients with service providers**: service search, provider profiles, request and service management, and in-app communication.
+- **Orchestrated** with Kestra, **loaded** with dlt into PostgreSQL
+- **Transformed** with dbt and Spark
+- **Streamed** in real time with Kafka
+- **Visualized** with Streamlit and Plotly
+
+`Python` `PostgreSQL` `dbt` `Spark` `Kafka` `Docker` `Streamlit`
+
+### Bladna Services
+![Mobile services marketplace](https://img.shields.io/badge/Clients_meet_service_providers-0550AE?style=flat-square)
+
+A mobile app connecting clients with service providers: search, profiles, request management and in-app communication.
 
 `Flutter` `Node.js` `MySQL`
-
-</td>
-</tr>
-</table>
 
 ---
 
-## 💼 Experience
+## 🧭 What I Do
 
-### Full-Stack Developer · KIM LINE DATA
-📍 Agadir, Morocco · 🗓️ April 2025 – May 2025
-
-Developed a mobile app connecting **travelers with trip organizers**.
-
-- Trip browsing, detail views and participation requests
-- Management of trips, invitations, participants and notifications
-- Messaging between travelers and organizers
-- Admin features for users, registrations, content and reports
-
-`Flutter` `Node.js` `MySQL`
+| Area | Focus |
+|---|---|
+| **AI Agents** | Tool calling, search and LLM evaluation |
+| **Machine Learning** | Scikit-learn, XGBoost, TensorFlow, NLP |
+| **Data Engineering** | Pipelines, ETL, warehousing, streaming |
+| **Analytics** | Power BI, Streamlit, Plotly, Tableau |
+| **App Development** | Flutter, Node.js, React |
 
 ---
 
@@ -99,59 +73,35 @@ Developed a mobile app connecting **travelers with trip organizers**.
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,java,dart,cpp,flutter,nodejs,react,django,tensorflow,sklearn,kafka,postgres,mysql,mongodb,docker,git,linux&theme=dark&perline=9" alt="Python, Java, Dart, C++, Flutter, Node.js, React, Django, TensorFlow, Scikit-learn, Kafka, PostgreSQL, MySQL, MongoDB, Docker, Git, Linux" />
+<img src="https://skillicons.dev/icons?i=python,java,dart,cpp,flutter,nodejs,react,django,tensorflow,sklearn,kafka,postgres,mysql,mongodb,docker,git,linux&theme=dark&perline=9" alt="Tech stack icons" />
 
 </div>
 
-| Area | Tools |
-|---|---|
-| **Data Engineering** | ETL · Data Pipelines · Data Warehousing · Apache Spark · Kafka · dbt · Apache Airflow · Kestra · dlt |
-| **AI & Data Science** | Machine Learning · Deep Learning · NLP · Scikit-learn · XGBoost · TensorFlow · Pydantic AI · Groq |
-| **Analysis & BI** | Pandas · NumPy · Power BI · Tableau · Streamlit · Plotly |
-| **Programming** | Python · SQL · Java · Dart · C++ |
-| **App Development** | Flutter · Node.js · React · Django |
-| **Databases & Tools** | PostgreSQL · MySQL · MongoDB · Docker · Git · Linux |
-
----
-
-## 🎓 Education
-
-| Period | Degree | School |
-|---|---|---|
-| **2026 – 2028** | Master in Data Engineering & AI | École Nationale Supérieure de l'IA et des Sciences des Données (ENSIASD) |
-| **2025 – 2026** | Licence d'Excellence in Data Analytics & AI | Faculty of Sciences of Agadir, Ibn Zohr University |
-| **2023 – 2025** | DUT in Computer Engineering | École Supérieure de Technologie d'Agadir |
-| **2022 – 2023** | Baccalaureate in Physical Sciences | Lycée Chabbi |
-
----
-
-## 📜 Certifications
-
-- Building Data Pipelines With Apache Airflow
-- Power BI Data Visualization Hero
-- Databricks
-
-## 🌍 Languages
-
-**Arabic** (native) · **French** (good) · **English** (good)
-
----
-
-## 📊 GitHub Stats
+```
+AI / ML        ▸  Scikit-Learn · XGBoost · TensorFlow · Pydantic AI · Groq
+Full-Stack     ▸  Flutter · Node.js · React · Django
+Data & Infra   ▸  Spark · Kafka · dbt · Airflow · Kestra · PostgreSQL · Docker
+```
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Khalidayaou&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Khalidayaou&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+<img src="assets/orbit.svg" width="100%" alt="Projects in orbit: UV Docs Agent, Mobility Pipeline, Bladna Services" />
 
 </div>
 
 ---
 
+## 📍 Currently
+
+- 🤖 Building AI agents and practical machine learning applications
+- ⚙️ Improving my data engineering and pipeline skills
+- 💻 Developing full-stack projects with Python and Java
+- 🤝 Open to data, AI and software engineering opportunities
+
 <div align="center">
 
-**💬 Open to internships and collaborations in data, AI and software engineering.**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,6,12,24&height=70&section=footer" width="100%" alt="" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,6,12,24&height=80&section=footer" width="100%" alt="Footer" />
+<sub>Built by <a href="https://github.com/Khalidayaou">@Khalidayaou</a></sub>
 
 </div>
