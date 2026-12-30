@@ -20,6 +20,8 @@
   <path d="M 225 210 a 200 95 0 1 1 400 0 a 200 95 0 1 1 -400 0" fill="none" stroke="#3fb950" stroke-opacity="0.3" stroke-dasharray="4 6"/>
   <path d="M 145 210 a 280 135 0 1 1 560 0 a 280 135 0 1 1 -560 0" fill="none" stroke="#d2a8ff" stroke-opacity="0.3" stroke-dasharray="4 6"/>
   <path d="M 75 210 a 350 170 0 1 1 700 0 a 350 170 0 1 1 -700 0" fill="none" stroke="#f0883e" stroke-opacity="0.3" stroke-dasharray="4 6"/>
+  <path d="M 105 210 a 320 155 0 1 1 640 0 a 320 155 0 1 1 -640 0" fill="none" stroke="#79c0ff" stroke-opacity="0.3" stroke-dasharray="4 6"/>
+  <path d="M 30 210 a 395 190 0 1 1 790 0 a 395 190 0 1 1 -790 0" fill="none" stroke="#ff7b72" stroke-opacity="0.3" stroke-dasharray="4 6"/>
 
   <circle cx="425" cy="210" r="40" fill="#1f6feb">
     <animate attributeName="r" values="38;43;38" dur="4s" repeatCount="indefinite"/>
@@ -45,5 +47,15 @@
     <circle r="10" fill="#f0883e"/>
     <text y="29" text-anchor="middle" font-size="14" font-weight="600" fill="#e6edf3">The Page</text>
     <animateMotion dur="42s" begin="-12s" repeatCount="indefinite" path="M 75 210 a 350 170 0 1 1 700 0 a 350 170 0 1 1 -700 0"/>
+  </g>
+  <g>
+    <circle r="10" fill="#79c0ff"/>
+    <text y="29" text-anchor="middle" font-size="14" font-weight="600" fill="#e6edf3">JavaFX App</text>
+    <animateMotion dur="36s" begin="-18s" repeatCount="indefinite" path="M 105 210 a 320 155 0 1 1 640 0 a 320 155 0 1 1 -640 0"/>
+  </g>
+  <g>
+    <circle r="10" fill="#ff7b72"/>
+    <text y="29" text-anchor="middle" font-size="14" font-weight="600" fill="#e6edf3">Trip App</text>
+    <animateMotion dur="46s" begin="-29s" repeatCount="indefinite" path="M 30 210 a 395 190 0 1 1 790 0 a 395 190 0 1 1 -790 0"/>
   </g>
 </svg>
