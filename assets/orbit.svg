@@ -1,1 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="420" viewBox="0 0 850 420" font-family="Segoe UI,Helvetica,Arial,sans-serif">
+  <rect width="850" height="420" rx="16" fill="#0d1117"/>
 
+  <g fill="#8b949e">
+    <circle cx="341" cy="87" r="1"><animate attributeName="opacity" values="0.2;1;0.2" dur="4s" repeatCount="indefinite"/></circle>
+    <circle cx="84" cy="284" r="0.8"><animate attributeName="opacity" values="0.2;1;0.2" dur="3.1s" repeatCount="indefinite"/></circle>
+    <circle cx="69" cy="269" r="0.8"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.1s" repeatCount="indefinite"/></circle>
+    <circle cx="454" cy="224" r="0.8"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.7s" repeatCount="indefinite"/></circle>
+    <circle cx="574" cy="227" r="0.8"><animate attributeName="opacity" values="0.2;1;0.2" dur="4.5s" repeatCount="indefinite"/></circle>
+    <circle cx="136" cy="124" r="1.4"><animate attributeName="opacity" values="0.2;1;0.2" dur="3.9s" repeatCount="indefinite"/></circle>
+    <circle cx="73" cy="305" r="1.4"><animate attributeName="opacity" values="0.2;1;0.2" dur="3.2s" repeatCount="indefinite"/></circle>
+    <circle cx="236" cy="33" r="1.4"><animate attributeName="opacity" values="0.2;1;0.2" dur="4.6s" repeatCount="indefinite"/></circle>
+    <circle cx="306" cy="224" r="0.8"><animate attributeName="opacity" values="0.2;1;0.2" dur="3.6s" repeatCount="indefinite"/></circle>
+    <circle cx="594" cy="167" r="1.4"><animate attributeName="opacity" values="0.2;1;0.2" dur="4.4s" repeatCount="indefinite"/></circle>
+    <circle cx="195" cy="62" r="1.4"><animate attributeName="opacity" values="0.2;1;0.2" dur="3.7s" repeatCount="indefinite"/></circle>
+    <circle cx="202" cy="200" r="0.8"><animate attributeName="opacity" values="0.2;1;0.2" dur="3.6s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <path d="M 305 210 a 120 55 0 1 1 240 0 a 120 55 0 1 1 -240 0" fill="none" stroke="#58a6ff" stroke-opacity="0.3" stroke-dasharray="4 6"/>
+  <path d="M 225 210 a 200 95 0 1 1 400 0 a 200 95 0 1 1 -400 0" fill="none" stroke="#3fb950" stroke-opacity="0.3" stroke-dasharray="4 6"/>
+  <path d="M 145 210 a 280 135 0 1 1 560 0 a 280 135 0 1 1 -560 0" fill="none" stroke="#d2a8ff" stroke-opacity="0.3" stroke-dasharray="4 6"/>
+  <path d="M 75 210 a 350 170 0 1 1 700 0 a 350 170 0 1 1 -700 0" fill="none" stroke="#f0883e" stroke-opacity="0.3" stroke-dasharray="4 6"/>
+
+  <circle cx="425" cy="210" r="40" fill="#1f6feb">
+    <animate attributeName="r" values="38;43;38" dur="4s" repeatCount="indefinite"/>
+  </circle>
+  <text x="425" y="217" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">KA</text>
+
+  <g>
+    <circle r="10" fill="#58a6ff"/>
+    <text y="29" text-anchor="middle" font-size="14" font-weight="600" fill="#e6edf3">UV Docs Agent</text>
+    <animateMotion dur="18s" begin="0s" repeatCount="indefinite" path="M 305 210 a 120 55 0 1 1 240 0 a 120 55 0 1 1 -240 0"/>
+  </g>
+  <g>
+    <circle r="10" fill="#3fb950"/>
+    <text y="29" text-anchor="middle" font-size="14" font-weight="600" fill="#e6edf3">Mobility Pipeline</text>
+    <animateMotion dur="25s" begin="-8s" repeatCount="indefinite" path="M 225 210 a 200 95 0 1 1 400 0 a 200 95 0 1 1 -400 0"/>
+  </g>
+  <g>
+    <circle r="10" fill="#d2a8ff"/>
+    <text y="29" text-anchor="middle" font-size="14" font-weight="600" fill="#e6edf3">Bladna Services</text>
+    <animateMotion dur="33s" begin="-22s" repeatCount="indefinite" path="M 145 210 a 280 135 0 1 1 560 0 a 280 135 0 1 1 -560 0"/>
+  </g>
+  <g>
+    <circle r="10" fill="#f0883e"/>
+    <text y="29" text-anchor="middle" font-size="14" font-weight="600" fill="#e6edf3">The Page</text>
+    <animateMotion dur="42s" begin="-12s" repeatCount="indefinite" path="M 75 210 a 350 170 0 1 1 700 0 a 350 170 0 1 1 -700 0"/>
+  </g>
+</svg>
