@@ -48,7 +48,7 @@ A data engineering pipeline for NYC CitiBike data, from ingestion to dashboard.
 
 `Python` `PostgreSQL` `dbt` `Spark` `Kafka` `Docker` `Streamlit`
 
-### Bladna Services
+### [Bladna Services](https://github.com/karimamaayou/bladnaservicesApp)
 ![Mobile services marketplace](https://img.shields.io/badge/Clients_meet_service_providers-0550AE?style=flat-square)
 
 A mobile app connecting clients with service providers: search, profiles, request management and in-app communication.
